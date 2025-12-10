@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Dialog id="createEditDialog" title="{viewModel>/dialogTitle}" contentWidth="500px">
+        <content>
+            <VBox id="dialogBox" class="sapUiMediumMargin">
+                <Label id="docLabel" text="Document Number:"/>
+                <Input id="documentInput" value="{Ebeln}" maxLength="10" enabled="{viewModel>/isCreate}"/>
+                
+                <Label id="orgLabel" text="Company Code:"/>
+                <Input id="orgInput" value="{Bukrs}" maxLength="4"/>
+                
+                <Label id="companyLabel" text="Purchasing Documnet Category:"/>
+                <Input id="companyInput" value="{Bstyp}" maxLength="4"/>
+                
+                <Label id="docTypeLabel" text="Purchase Document Type:"/>
+                <Input id="docTypeInput" value="{Bsart}" maxLength="2"/>
+                
+                <Label id="vendorLabel" text="Vendor Account Number:"/>
+                <Input id="vendorInput" value="{Lifnr}" maxLength="10"/>
+                
+                <Label id="exchangeLabel" text="Purchasing Organization:"/>
+                <Input id="exchangeInput" value="{Ekorg}" type="Number"/>
+                
+                
+                <Label id="supplierLabel" text="Purchasing Group:"/>
+                <Input id="supplierInput" value="{Ekgrp}" maxLength="10"/>
+                
+                <Label id="dateLabel1" text="Start of Validity period:"/>
+                <DatePicker id="datePicker1" value="{
+                    path: 'Kdatb',
+                    type: 'sap.ui.model.type.Date'
+                }"/>
+
+                <Label id="dateLabel2" text="End of validity period:"/>
+                <DatePicker id="datePicker2" value="{
+                    path: 'Kdate',
+                    type: 'sap.ui.model.type.Date'
+                }"/>
+
+            </VBox>
+        </content>
+        <beginButton>
+            <Button id="saveBtn" text="{viewModel>/saveButtonText}" press=".onSavePress" type="Emphasized"/>
+        </beginButton>
+        <endButton>
+            <Button id="cancelBtn" text="Cancel" press=".onCancelPress"/>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

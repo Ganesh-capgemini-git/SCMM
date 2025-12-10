@@ -1,0 +1,69 @@
+<mvc:View controllerName="com.capgemini.scmm.z1140scmm.controller.Header"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}" class='sapUiResponsiveMargin'>
+        <content>
+        <Panel >
+            <Table id="headerTable"
+                   items="{/PurchaseOrderSet}"
+                   growing="true"
+                   inset="true"
+                   growingThreshold="5"
+                   mode="MultiSelect"
+                   selectionChange=".onSelectionChange">
+                <headerToolbar>
+                    <Toolbar id='toolBar'>
+                        <Title id="title" text="Header Info" level="H2" />
+                        <!-- <ToolbarSpacer id="toolbarSpacer"/> -->
+                        <Button id="createButton" text="Create" icon="sap-icon://add" press=".onCreatePress" type="Success"/>
+                        <Button id="editButton" text="Edit" icon="sap-icon://edit" press=".onEditPress" enabled="false" type="Emphasized"/>
+                        <Button id="deleteButton" text="Delete" icon="sap-icon://delete" press=".onDeletePress" enabled="false" type="Reject"/>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column id='column1'>
+                        <Text id='text1' text="Purchasing Document Number"/>
+                    </Column>
+                    <Column id='column2'>
+                        <Text id='text2' text="Company Code"/>
+                    </Column>
+                    <Column id='column3'>
+                        <Text id='text3' text="Purchasing Document Category"/>
+                    </Column>
+                    <Column id='column4'>
+                        <Text id='text4' text="Purchase Document Type"/>
+                    </Column>
+                    <Column id='column5'>
+                        <Text id='text5' text="Vendor Account number"/>
+                    </Column>
+                    <Column id='column6'>
+                        <Text id='text6' text="Purchasing organization"/>
+                    </Column>
+                    <Column id='column7'>
+                        <Text id='text7' text="Purchasing Group"/>
+                    </Column>
+                    <Column id='column8'>
+                        <Text id='text8' text="Validity Start"   />
+                    </Column>
+                    <Column id='column9'>
+                        <Text id='text9' text="Validity end"/>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="columnListItems" type="Navigation" press=".onPress">
+                        <Text id="Ctext1" text="{Ebeln}"/>
+                        <Text id="Ctext9" text="{Bukrs}"/>
+                        <Text id="Ctext2" text="{Bstyp}"/>
+                        <Text id="Ctext3" text="{Bsart}"/>
+                        <Text id="Ctext4" text="{Lifnr}"/>
+                        <Text id="Ctext5" text="{Ekorg}"/>
+                        <Text id="Ctext6" text="{Ekgrp}"/>
+                        <Text id="Ctext7" text="{Kdatb}"/>
+                        <Text id="Ctext8" text="{Kdate}"/>
+                    </ColumnListItem>
+                </items>
+            </Table>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>

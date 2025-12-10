@@ -1,0 +1,21 @@
+<mvc:View
+    controllerName="com.capgemini.scmm.z1140scmm.controller.Supplier"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true">
+    <Page id="supplierPage" title="Supplier Details" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+            <ObjectHeader
+                title="{Name1}"
+                icon="sap-icon://customer-and-supplier"
+                number="{Lifnr}"
+                numberUnit="Supplier ID">
+    <attributes>
+        <ObjectAttribute text="Country Key: {Land1}" />
+        <ObjectAttribute text="Vendor's Address Region: {Regio}" />
+        <ObjectAttribute text="Postal Code: {Pstlz}" />
+    </attributes>
+            </ObjectHeader>
+        </content>
+    </Page>
+</mvc:View>

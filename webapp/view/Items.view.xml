@@ -1,0 +1,80 @@
+<mvc:View 
+    controllerName="com.capgemini.scmm.z1140scmm.controller.Items"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true">
+    <Page id="itemsPage" title="Purchase Items" showNavButton="true" navButtonPress=".onNavBack">
+ 
+<ObjectHeader
+    title="Purchase Order Header: {Ebeln}"
+    icon="sap-icon://course-program"
+    number="{Bukrs}"
+    numberUnit="Company Code">
+
+    <attributes>
+        <ObjectAttribute text="Purchase Doc No: {Ebeln}" />
+        <ObjectAttribute text="Company Code: {Bukrs}" />
+        <ObjectAttribute text="Purchase Type: {Bsart}" />
+        <ObjectAttribute text="Document Category: {Bstyp}" />
+        <ObjectAttribute text="Purchase Org: {Ekorg}" />
+        <ObjectAttribute text="Purchase Group: {Ekgrp}" />
+        <ObjectAttribute 
+            text="{path: 'Kdatb', type: 'sap.ui.model.type.Date', formatOptions: {style: 'medium'}}" 
+        />
+        <ObjectAttribute 
+            text="{path: 'Kdate', type: 'sap.ui.model.type.Date', formatOptions: {style: 'medium'}}" 
+        />
+        <ObjectAttribute text="Vendor: {Lifnr}" />
+    </attributes>
+
+</ObjectHeader>
+
+        <content>
+            <Table id="itemsTable"
+                   items="{/PurchaseItemSet}"
+                   growing="true"
+                   growingThreshold="10">
+                <headerToolbar>
+                    <Toolbar id="itemsToolBar">
+                        <Title id="itemsTitle" text="Items Info" level="Auto"></Title>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column id="itemsColumn1">
+                        <Text id="itemsText1" text="Document Number"/>
+                    </Column>
+                   <!-- <Column id="itemsColumn2">
+                        <Text id="itemsText2" text="Item Number"/>
+                    </Column>  -->
+                    <Column id="itemsColumn3">
+                        <Text id="itemsText3" text="Material Number"/>
+                    </Column>
+                    <Column id="itemsColumn4">
+                        <Text id="itemsText4" text="Quantity"/>
+                    </Column>
+                    <Column id="itemsColumn5">
+                        <Text id="itemsText5" text="Unit"/>
+                    </Column>
+                    <Column id="itemsColumn6">
+                        <Text id="itemsText6" text="Attyp"/>
+                    </Column>
+                    <Column id="itemsColumn7">
+                        <Text id="itemsText7" text="Vendor no"/>
+                    </Column>
+ 
+                    </columns>
+                <items>
+                    <ColumnListItem id="itemsColumnListItems" type="Navigation" press="onPress"> 
+                        <Text id="itemsCtext1" text="{filteredArray>Ebeln}"/>
+                        <Text id="itemsCtext2" text="{filteredArray>Ebelp}"/>
+                        <Text id="itemsCtext3" text="{filteredArray>Matnr}"/>
+                        <Text id="itemsCtext4" text="{filteredArray>Idnlf}"/>
+                        <Text id="itemsCtext5" text="{filteredArray>Attyp}"/>
+                        <Text id="itemsCtext6" text="{filteredArray>Mfrnr}"/> 
+
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,24 @@
+{
+  "generationParameters": {
+    "generationDate": "Sun Nov 30 2025 19:41:20 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://in-blr-srv1.corp.capgemini.com:8000/sap/opu/odata/sap/ZGW1140_SCMM_SRV",
+    "appName": "z1140_scmm",
+    "appTitle": "Purchase Order Details",
+    "appDescription": "An SAP UI5 application.",
+    "appNamespace": "com.capgemini.scmm",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.143.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.5",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
